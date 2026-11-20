@@ -11,3 +11,6 @@
 # 13.11.2026
 Anforderungsanalyse kontrollieren und eventuell Verbesserungen machen
 Anfangen den Code schreiben
+# 20.11.2026
+Am Code vom Projekt arbeiten
+Evtl. Tetsfallspezifikationmachen
