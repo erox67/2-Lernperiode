@@ -1,19 +1,19 @@
 # 2-Lernperiode
 # 23.10.2026
- Ich möchte am Modul 431 arbeiten sodass ich nächste Woche möglichst wenig Stress habe
+ Ich möchte am Modul 431 arbeiten sodass ich nächste Woche möglichst wenig Stress habe,
  Wenn ich fertig kommen würde, würde für die Prüfung vom Modul 319 lernen
 # 30.10.2026
- Ich wiederhole Funktionen und verschatlungen
- Ideen Sammeln für ein Projekt
+ Ich wiederhole Funktionen und verschatlungen,
+ Ideen Sammeln für ein Projekt,
  Einbisschen am Projekt arbeiten
 # 06.11.2026
  Am Projekt arbeiten also Informieren und Planen
 # 13.11.2026
-Anforderungsanalyse kontrollieren und eventuell Verbesserungen machen
+Anforderungsanalyse kontrollieren und eventuell Verbesserungen machen,
 Anfangen den Code schreiben
 # 20.11.2026
-Am Code vom Projekt arbeiten
+Am Code vom Projekt arbeiten,
 Evtl. Tetsfallspezifikationmachen
 # 27.11.2026
-An der Präsentation arbeiten
+An der Präsentation arbeiten,
 Tetsfallspezifikation überarbeiten
