@@ -14,3 +14,6 @@ Anfangen den Code schreiben
 # 20.11.2026
 Am Code vom Projekt arbeiten
 Evtl. Tetsfallspezifikationmachen
+# 27.11.2026
+An der Präsentation arbeiten
+Tetsfallspezifikation überarbeiten
