@@ -17,3 +17,6 @@ Evtl. Tetsfallspezifikationmachen
 # 27.11.2026
 An der Präsentation arbeiten,
 Tetsfallspezifikation überarbeiten
+# 04.12.2026
+Projekt nochmal analysieren
+Evtl. Verbesserungen vornehmen am Code
