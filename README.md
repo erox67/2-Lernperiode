@@ -18,5 +18,5 @@ Evtl. Tetsfallspezifikationmachen
 An der Präsentation arbeiten,
 Tetsfallspezifikation überarbeiten
 # 04.12.2026
-Projekt nochmal analysieren
+Projekt nochmal analysieren,
 Evtl. Verbesserungen vornehmen am Code
