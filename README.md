@@ -20,3 +20,6 @@ Tetsfallspezifikation überarbeiten
 # 04.12.2026
 Projekt nochmal analysieren,
 Evtl. Verbesserungen vornehmen am Code
+# 11.12.2026
+Portfolio vom Modul 162 fertig machen,
+Evtl. vorbereiten auf die Prüfung vom Modul 162
