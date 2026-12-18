@@ -23,3 +23,5 @@ Evtl. Verbesserungen vornehmen am Code
 # 11.12.2026
 Portfolio vom Modul 162 fertig machen,
 Evtl. vorbereiten auf die Prüfung vom Modul 162
+# 18.12.2027
+Am Handlungsziel 2 vom Modul 117 arbeiten (Die Word Dokumente)
